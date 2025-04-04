@@ -42,6 +42,7 @@ v1.0.1
 - ADDED Session ETA
 - ADDED Indicator Triangle
 - ADDED Help-Page Button
+- FIXED Counter-Pause-Problems
 - REMOVED Save-Button
 
 v.1.0.0
