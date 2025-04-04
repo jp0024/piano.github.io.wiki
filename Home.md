@@ -2,7 +2,7 @@
 
 This app is an interactive training tool for learning to read sheet music quickly, supporting both treble and bass clefs. It is primarily aimed at musicians who want to improve their eye-hand coordination in music reading – especially when using a connected MIDI instrument like a digital piano or MIDI keyboard.
 
-! Currently the App is available in German only
+**! Currently the App is available in German only**
 
 ### ⚠️ Usage
 
@@ -39,12 +39,12 @@ This app was developed with the assistance of **ChatGPT** (GPT o3 mini high) and
 
 ### 🛠️ ChangeLog
 
-v1.0.1
-- ADDED Counter
-- ADDED Session ETA
-- ADDED Indicator Triangle
-- ADDED Help-Page Button
-- REMOVED Save-Button
+`v1.0.1`
+`- ADDED Counter`
+`- ADDED Session ETA`
+`- ADDED Indicator Triangle`
+`- ADDED Help-Page Button`
+`- REMOVED Save-Button`
 
-v.1.0.0
-- ADDED Basic System
+`v.1.0.0`
+`- ADDED Basic System`
