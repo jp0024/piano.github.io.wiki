@@ -39,12 +39,12 @@ This app was developed with the assistance of **ChatGPT** (GPT o3 mini high) and
 
 ### 🛠️ ChangeLog
 
-`v1.0.1`
-`- ADDED Counter`
-`- ADDED Session ETA`
-`- ADDED Indicator Triangle`
-`- ADDED Help-Page Button`
-`- REMOVED Save-Button`
+v1.0.1
+- ADDED Counter
+- ADDED Session ETA
+- ADDED Indicator Triangle
+- ADDED Help-Page Button
+- REMOVED Save-Button
 
-`v.1.0.0`
-`- ADDED Basic System`
+v.1.0.0
+- ADDED Basic System
