@@ -36,3 +36,15 @@ Any device that supports MIDI transmission is compatible.
 ### 🤖 About Development
 
 This app was developed with the assistance of **ChatGPT** (GPT o3 mini high) and was iteratively expanded and customized by the developer.
+
+### ChangeLog
+
+v1.0.1
+- ADDED Counter
+- ADDED Session ETA
+- ADDED Indicator Triangle
+- ADDED Help-Page Button
+- REMOVED Save-Button
+
+v.1.0.0
+- ADDED Basic System
