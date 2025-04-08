@@ -37,6 +37,9 @@ This app was developed with the assistance of **ChatGPT** (GPT o3 mini high) and
 
 ### 🛠️ ChangeLog
 
+v.1.0.2
+- ADDED Finger splitting Mode
+
 v1.0.1
 - ADDED Counter
 - ADDED Session ETA
