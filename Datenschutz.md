@@ -1,6 +1,6 @@
 # Datenschutzerklärung [ DEUTSCH ]
 
-Diese Datenschutzerklärung informiert Sie detailliert über Art, Umfang und Zweck der Erhebung, Speicherung, Nutzung und Weitergabe Ihrer Daten im Zusammenhang mit der Nutzung der App („Notentraining – Anpassung“). Die App läuft im Browser oder in einer iOS-App und verarbeitet Daten ausschließlich lokal auf Ihrem Gerät – es werden keine personenbezogenen Daten an Dritte oder zentrale Server übermittelt.
+Diese Datenschutzerklärung informiert Sie detailliert über Art, Umfang und Zweck der Erhebung, Speicherung, Nutzung und Weitergabe Ihrer Daten im Zusammenhang mit der Nutzung der App („Klavier“). Die App läuft im Browser oder in einer iOS-App und verarbeitet Daten ausschließlich lokal auf Ihrem Gerät – es werden keine personenbezogenen Daten an Dritte oder zentrale Server übermittelt.
 
 ---
 
@@ -114,7 +114,7 @@ Diese App verarbeitet und speichert Daten ausschließlich lokal auf Ihrem Endger
 
 # Privacy Policy [ ENGLISH ]
 
-This Privacy Policy provides detailed information about the type, scope, and purposes of the collection, storage, use, and disclosure of your data in connection with the use of the app (“Notentraining – Anpassung”). The app runs in the browser or as an iOS app and processes data exclusively on your device – no personal data is transmitted to third parties or central servers.
+This Privacy Policy provides detailed information about the type, scope, and purposes of the collection, storage, use, and disclosure of your data in connection with the use of the app (“Klavier”). The app runs in the browser or as an iOS app and processes data exclusively on your device – no personal data is transmitted to third parties or central servers.
 
 ---
 
