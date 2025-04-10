@@ -8,6 +8,11 @@ Simply connect a USB device between your piano and reading device (e.g., iPad, L
 
 Any cable that supports MIDI transmission is compatible.
 
+<video width="640" height="360" controls>
+  <source src="https://github.com/jp0024/piano.github.io/blob/main/ScreenRecording_04-10-2025%2011-44-06_1.mp4?raw=true" type="video/mp4">
+  Dein Browser unterstützt das Video-Tag nicht.
+</video>
+
 
 ### 🔧 Features
 
