@@ -1,1 +1,1 @@
-You can use the Issues Section to inform us about any errors or service requests. If you need further support you can write an E-Mail to mailto:helpklavierapp@gmail.com
+You can use the Issues Section to inform us about any errors or service requests. If you need further support you can write an E-Mail to [helpklavierapp@gmail.com](mailto:helpklavierapp@gmail.com)
