@@ -8,7 +8,7 @@ Diese Datenschutzerklärung informiert Sie detailliert über Art, Umfang und Zwe
 
 **Verantwortlicher für die Datenverarbeitung im Sinne der Datenschutz-Grundverordnung (DSGVO):**  
 **J. Jakob**  
-E-Mail: [derjakob.janphilipp@gmail.com](mailto:derjakob.janphilipp@gmail.com)
+E-Mail: [helpklavierapp@gmail.com](mailto:helpklavierapp@gmail.com)
 
 ---
 
@@ -122,7 +122,7 @@ This Privacy Policy provides detailed information about the type, scope, and pur
 
 **Data Controller for Personal Data Processing in accordance with the GDPR:**  
 **J. Jakob**  
-E-mail: [derjakob.janphilipp@gmail.com](mailto:derjakob.janphilipp@gmail.com)
+E-mail: [helpklavierapp@gmail.com](mailto:helpklavierapp@gmail.com)
 
 ---
 
