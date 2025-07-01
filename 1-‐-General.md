@@ -33,6 +33,7 @@ Any cable that supports MIDI transmission is compatible.
 - [Canvas Confetti](https://github.com/catdad/canvas-confetti) – Visual celebration effects
 - [Web MIDI API](https://developer.mozilla.org/en-US/docs/Web/API/MIDIAccess)
 - [Web Bluetooth API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Bluetooth_API)
+- [Twenmoji](https://cdn.jsdelivr.net/npm/twemoji@14.0.2/dist/twemoji.min.js)
 
 ### 🤖 About Development
 
