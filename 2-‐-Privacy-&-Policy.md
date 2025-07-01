@@ -23,11 +23,10 @@ Diese App dient der spielerischen Übung und dem Training von Musiknoten. Als ni
 ### a) Lokale Speicherung (Local Storage und Session Storage)
 
 - **Zweck:**  
-  Speicherung von Trainingsfortschritten, Highscores, Trophäen, Streak-Daten, Einstellungen etc.
+  Speicherung von Trainingsfortschritten, Highscores, Streak-Daten, Einstellungen etc.
 
 - **Art der Daten:**  
   - Statistiken wie Anzahl der Versuche, Reaktionszeiten, Erfolgsquote.
-  - Freigeschaltete Trophäen.
   - Sessiondauer, Öffnungszeiten, Nutzungsverhalten.
 
 - **Verarbeitung:**  
@@ -40,34 +39,7 @@ Diese App dient der spielerischen Übung und dem Training von Musiknoten. Als ni
 
 ---
 
-## 4. Apple Game Center (nur iOS-Version)
-
-### a) Was wird übermittelt?
-
-Sofern Sie Game Center aktiv nutzen (angemeldet sind), werden folgende anonymisierte Spielstatistiken übermittelt:
-- **Highscore-Werte:** Genauigkeit (in %), Spieldauer, Modus
-- **Erfolge (Trophäen):** IDs für freigeschaltete Erfolge
-
-### b) Wofür?
-
-Diese Daten dienen der:
-- Anzeige von Bestenlisten (Leaderboards)
-- Verwaltung von Erfolgen (Achievements)
-- Gamification und Motivation im Training
-
-### c) Ihre Kontrolle
-
-- **Voraussetzung:** Die Nutzung von Game Center ist freiwillig und setzt Ihre Zustimmung in iOS voraus.
-- **Deaktivierung:** Sie können Game Center jederzeit über Ihre iOS-Einstellungen deaktivieren oder sich abmelden.
-- **Keine Übermittlung ohne Anmeldung:** Ohne aktive Anmeldung bei Game Center erfolgt keine Datenübertragung.
-
-### d) Verantwortlichkeit
-
-Die Verarbeitung dieser Game-Center-Daten unterliegt den Datenschutzrichtlinien von **Apple Inc.** (siehe: [https://www.apple.com/de/legal/privacy/](https://www.apple.com/de/legal/privacy/)).
-
----
-
-## 5. Verarbeitung Drittanbieterinhalte
+## 4. Verarbeitung Drittanbieterinhalte
 
 Die App bindet externe Skripte und Ressourcen ein, um ihre Funktionalitäten zu erweitern:
 - **CDN-Ressourcen:**  
@@ -78,17 +50,16 @@ Die App bindet externe Skripte und Ressourcen ein, um ihre Funktionalitäten zu 
 
 ---
 
-## 6. Rechtsgrundlage der Datenverarbeitung
+## 5. Rechtsgrundlage der Datenverarbeitung
 
-Die Datenverarbeitung basiert auf Art. 6 Abs. 1 lit. a (Einwilligung) und lit. f (berechtigtes Interesse an Funktionalität und Trainingserfolg) der DSGVO. Die Game-Center-Nutzung beruht auf Ihrer freiwilligen Apple-Anmeldung.
+Die Datenverarbeitung basiert auf Art. 6 Abs. 1 lit. a (Einwilligung) und lit. f (berechtigtes Interesse an Funktionalität und Trainingserfolg) der DSGVO.
 
 ---
 
-## 7. Datensicherheit
+## 6. Datensicherheit
 
 - Es findet **keine zentrale Speicherung** Ihrer Daten statt.
 - Die App selbst sendet keine personenbezogenen Daten an Dritte.
-- Für Game-Center-Daten gelten die Sicherheitsstandards von Apple.
 
 ---
 
@@ -122,7 +93,7 @@ Diese App verarbeitet und speichert Daten ausschließlich lokal auf Ihrem Endger
 
 ---
 
-*Stand: April 2025*
+*Stand: Juli 2025*
 
 ---
 
@@ -155,7 +126,6 @@ This app is designed for the playful exercise and training of music notes. As a 
 
 - **Type of Data:**  
   - Statistics: Number of attempts, reaction times, accuracy.
-  - Trophies: Unlocked achievements.
   - Usage Data: Session times, access days, interface preferences.
 
 - **Processing:**  
@@ -166,36 +136,10 @@ This app is designed for the playful exercise and training of music notes. As a 
 - The app uses the **Web MIDI API** to receive input from connected MIDI devices — processed locally only.
 - Technologies such as **VexFlow** (for rendering music notation) and **canvas-confetti** (for animation) are loaded via CDNs. No personal data is collected.
 
----
-
-## 4. Apple Game Center (iOS only)
-
-### a) What is transmitted?
-
-If Game Center is enabled and you are signed in, the app transmits:
-- **High Score Data:** Accuracy (%), play duration, mode
-- **Achievements:** IDs of unlocked trophies
-
-### b) Purpose
-
-These data points are used for:
-- Displaying leaderboards
-- Managing achievements
-- Supporting gamified motivation and progress
-
-### c) Your Control
-
-- **Opt-in:** Game Center must be explicitly enabled in iOS.
-- **Deactivation:** You can sign out or disable Game Center at any time.
-- **No Transmission Without Consent:** Data is not sent unless Game Center is active.
-
-### d) Third-Party Responsibility
-
-Game Center data is governed by **Apple Inc.** policies. See: [https://www.apple.com/privacy/](https://www.apple.com/privacy/)
 
 ---
 
-## 5. Use of Third-Party Content
+## 4. Use of Third-Party Content
 
 The app integrates external scripts and assets for additional functionality:
 - **CDNs:** Scripts like VexFlow and canvas-confetti are loaded from external servers. Standard request info is transmitted, but **no personal or sensitive data**.
@@ -203,13 +147,13 @@ The app integrates external scripts and assets for additional functionality:
 
 ---
 
-## 6. Legal Basis
+## 5. Legal Basis
 
-Data processing is based on your voluntary use (Art. 6 para. 1 lit. a GDPR) and the app’s legitimate interest in functionality and improvement (Art. 6 para. 1 lit. f GDPR). Game Center data processing requires your consent via Apple.
+Data processing is based on your voluntary use (Art. 6 para. 1 lit. a GDPR) and the app’s legitimate interest in functionality and improvement (Art. 6 para. 1 lit. f GDPR).
 
 ---
 
-## 7. Data Security
+## 6. Data Security
 
 - The app stores no data on external servers.
 - No personal data is transmitted by the app itself.
@@ -217,7 +161,7 @@ Data processing is based on your voluntary use (Art. 6 para. 1 lit. a GDPR) and 
 
 ---
 
-## 8. Your Rights
+## 7. Your Rights
 
 You may:
 - **Access** data (as visible in your usage history)
@@ -227,23 +171,17 @@ You may:
 
 ---
 
-## 9. Changes to this Privacy Policy
+## 8. Changes to this Privacy Policy
 
 We may update this policy as needed. The latest version will always be available in this document.
 
 ---
 
-## 10. Contact
+## 9. Contact
 
 **J. Jakob**  
 E-mail: [helpklavierapp@gmail.com](mailto:helpklavierapp@gmail.com)
 
 ---
 
-## 11. Final Notice
-
-This app is built to preserve your privacy. All data remains on your device unless you explicitly enable Game Center integration.
-
----
-
-*Version: April 2025*
+*Version: July 2025*
